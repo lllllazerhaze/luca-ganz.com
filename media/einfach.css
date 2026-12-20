@@ -1,0 +1,11 @@
+@font-face{font-family:SpaceMono;src:url(/media/schrift/SpaceMono-Regular.ttf);font-display:swap}
+@font-face{font-family:Sneaky;src:url(/media/schrift/SneakyTimes-Regular.woff2);font-display:swap}
+body{margin:0 auto;max-width:44rem;padding:1rem 1rem 4rem;font:15px/1.55 SpaceMono,ui-monospace,monospace;color:#000;background:#fff}
+header{padding:.5rem 0 2rem}
+h1{font:400 2.6rem/1.05 Sneaky,serif;margin:0 0 .5rem}
+h2{font:400 1rem SpaceMono,monospace;margin:2rem 0 .5rem;border-top:1px solid #000;padding-top:.4rem}
+.meta,small{color:#555}
+a{color:#000}
+img{max-width:100%;height:auto;display:block;margin:1rem 0}
+ul{padding-left:1.2rem}
+blockquote{margin:1rem 0;padding-left:1rem;border-left:1px solid #000}

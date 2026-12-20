@@ -1,0 +1,13 @@
+{
+  "name": "lucaganz-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "vorschau": "node build.mjs && npx --yes serve public"
+  },
+  "dependencies": {
+    "js-yaml": "4.1.0"
+  },
+  "engines": { "node": ">=20" }
+}

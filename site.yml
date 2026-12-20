@@ -1,0 +1,15 @@
+# site.yml — Einstellungen für die ganze Website.
+# Ändern, speichern: die Seite baut sich neu.
+
+name: Luca Ganz
+adresse: luca-ganz.com          # erscheint in den Fensterleisten
+beschreibung: Kunst, Musik, Forschung und Institution. Frankfurt am Main.
+
+# Erscheint auf der Visitenkarte (Fenster „kontakt“). Leer lassen = Platzhalter.
+kontakt:
+  email: ""
+  telefon: ""
+
+# Einträge ohne eigenes Bild bekommen eine GIF-Schleife aus media/platzhalter/.
+# false = keine Platzhalter, die Kachel bleibt dann ohne Bild.
+platzhalter: true

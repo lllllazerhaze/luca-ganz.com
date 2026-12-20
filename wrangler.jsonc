@@ -1,0 +1,11 @@
+// Cloudflare: liefert den Ordner public/ als Website aus (Workers Static Assets).
+// Nur public/ wird hochgeladen – content/, privat/ und alles andere nicht.
+{
+  "name": "lucaganz-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
